@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galaxy Electricals | Chakkarakal, Kannur</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(#e8eef7, #f5f5f5);
+    }
+    header {
+      background: linear-gradient(90deg,#1e3a8a,#3b82f6);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .section {
+      padding: 25px;
+      background: white;
+      margin: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration:none;
+      color:#1e3a8a;
+      font-weight:bold;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .section {
+      padding: 20px;
+      background: white;
+      margin: 15px;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #1e3a8a;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    footer {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+      @keyframes slide {
+      0% {transform:translateX(0);} 
+      33% {transform:translateX(-100%);}  
+      66% {transform:translateX(-200%);}  
+      100% {transform:translateX(0);}  
+    }
+    body.dark{
+      background:#1a1a1a;
+      color:white;
+    }
+    body.dark .section{background:#2b2b2b;color:white;}
+    body.dark nav a{color:white;}
+</style>
+</head>
+<body>
+  <header>
+    <h1>Galaxy Electricals</h1>
+    <p>Plumbing & Sanitary • Chakkarakal, Kannur</p>
+  </header>
+
+  <nav style="background:#93c5fd;padding:10px;text-align:center;">
+    <a href="#home" style="margin:0 10px;">Home</a>
+    <a href="#services" style="margin:0 10px;">Services</a>
+    <a href="#products" style="margin:0 10px;">Products</a>
+    <a href="#contact" style="margin:0 10px;">Contact</a>
+    <a href="#about" style="margin:0 10px;">About</a>
+  </nav>
+
+  <!-- Hero Slider -->
+  <div class="slider" style="overflow:hidden;position:relative;height:220px;margin:20px;border-radius:15px;">
+    <div class="slides" style="display:flex;width:300%;height:100%;animation:slide 12s infinite;">
+      <img src="https://via.placeholder.com/1200x400?text=Electrical+Products" style="width:100%;object-fit:cover;">
+      <img src="https://via.placeholder.com/1200x400?text=Plumbing+Materials" style="width:100%;object-fit:cover;">
+      <img src="https://via.placeholder.com/1200x400?text=Sanitary+Fittings" style="width:100%;object-fit:cover;">
+    </div>
+  </div>
+
+  <div class="section" id="products">
+    <h2>Our Products</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:15px;">
+      <div style="background:#f0f4ff;padding:10px;border-radius:10px;text-align:center;">Switches</div>
+      <div style="background:#f0f4ff;padding:10px;border-radius:10px;text-align:center;">LED Lights</div>
+      <div style="background:#f0f4ff;padding:10px;border-radius:10px;text-align:center;">Pipes</div>
+      <div style="background:#f0f4ff;padding:10px;border-radius:10px;text-align:center;">Sanitaryware</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>About Us</h2>
+    <p>Your trusted shop for electrical, plumbing, and sanitary products. Quality service and fair pricing guaranteed.</p>
+  </div>
+
+  <div class="section">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Electrical wiring & installation</li>
+      <li>Plumbing repairs & bathroom fittings</li>
+      <li>Home delivery of materials</li>
+      <li>Free quotations</li>
+      <li>Water tank & motor installation</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Contact Us</h2>
+    <p>📍 Galaxy Electricals, Chakkarakal, Kannur</p>
+    <p>📞 Phone: +91-XXXXXXXXXX</p>
+    <p>📱 WhatsApp: +91-XXXXXXXXXX</p>
+  </div>
+
+    <div class="section" id="enquiry">
+    <h2>Online Enquiry Form</h2>
+    <form style="display:flex;flex-direction:column;gap:10px;">
+      <input type="text" placeholder="Your Name" required style="padding:10px;border-radius:6px;border:1px solid #ccc;">
+      <input type="tel" placeholder="Phone Number" required style="padding:10px;border-radius:6px;border:1px solid #ccc;">
+      <textarea placeholder="Your Message" required style="padding:10px;border-radius:6px;border:1px solid #ccc;height:100px;"></textarea>
+      <button type="submit" style="background:#1e3a8a;color:white;padding:10px;border:none;border-radius:6px;cursor:pointer;">Send Enquiry</button>
+    </form>
+  </div>
+
+  <div class="section" id="map">
+    <h2>Find Us on Map</h2>
+    <iframe src="https://www.google.com/maps?q=Galaxy+Electricals+Chakkarakal&output=embed" width="100%" height="300" style="border:0;border-radius:10px;"></iframe>
+  </div>
+
+<footer>
+    <p>© 2025 Galaxy Electricals. All rights reserved.</p>
+  </footer>
+
+  <!-- Theme Toggle -->
+  <button onclick="document.body.classList.toggle('dark');" style="position:fixed;bottom:90px;right:20px;padding:10px;background:#1e3a8a;color:white;border:none;border-radius:8px;cursor:pointer;">🌓 Theme</button>
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" style="position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 12px 18px; border-radius: 50%; font-size: 22px; text-decoration: none; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">💬</a>
+</body>
+</html>
